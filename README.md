@@ -14,6 +14,8 @@
   <img src="https://img.shields.io/badge/Linux-preview-555555" alt="Linux preview">
 </p>
 
+<p align="center"><a href="README.zh-CN.md">简体中文说明</a> · English</p>
+
 <p align="center"><b>The #1 open-source alternative to OpenAI Skydive. Talk, it clicks.</b></p>
 
 <p align="center">
